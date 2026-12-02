@@ -1,4 +1,4 @@
-### Current Moon Phase: 🌗 Last Quarter 49.23%
+### Current Moon Phase: 🌘 Waning Crescent 39.37%
 ![Moon Phase](moonphase.png)
 ### Next Key Phases
 ![Gallery](gallery.png)
