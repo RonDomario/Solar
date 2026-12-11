@@ -1,4 +1,4 @@
-### Current Moon Phase: 🌒 Waxing Crescent 4.14%
+### Current Moon Phase: 🌒 Waxing Crescent 7.24%
 ![Moon Phase](moonphase.png)
 ### Next Key Phases
 ![Gallery](gallery.png)
