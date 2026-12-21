@@ -1,4 +1,4 @@
-### Current Moon Phase: 🌔 Waxing Gibbous 86.23%
+### Current Moon Phase: 🌔 Waxing Gibbous 87.16%
 ![Moon Phase](moonphase.png)
 ### Next Key Phases
 ![Gallery](gallery.png)
