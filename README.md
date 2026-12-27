@@ -1,4 +1,4 @@
-### Current Moon Phase: 🌖 Waning Gibbous 87.82%
+### Current Moon Phase: 🌖 Waning Gibbous 86.41%
 ![Moon Phase](moonphase.png)
 ### Next Key Phases
 ![Gallery](gallery.png)
